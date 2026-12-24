@@ -16,6 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="pages/page_001.webp" type="image/webp">
+<link rel="icon" href="favicon.ico" sizes="any">
 <title>Пульс Леониды №01 — электронный журнал</title>
 <style>
 :root{--pink:#ff168c;--pink2:#ff65b4;--navy:#071021;--ink:#f8f4fb;--soft:#aab8d2;--page:#f8eadc;--page-shadow:#00000038;--pageRatio:0.70665083;--pageW:min(42vw, calc((100dvh - 190px) * var(--pageRatio)));--radius:8px;}
@@ -66,13 +67,20 @@ button,input{font:inherit} button{cursor:pointer} button:focus-visible,input:foc
 @media (max-width:900px){.brand-sub{display:none} .btn{padding:9px 10px;font-size:12px} .topbar{height:auto;min-height:58px}}
 @media (max-width:760px){:root{--pageW:min(86vw, calc((100dvh - 205px) * var(--pageRatio)))} .book-shell{display:none} .mobile-book{display:block} .reader{padding:10px 28px 10px} .side-arrow{width:33px;height:54px;font-size:26px;border-radius:10px} .side-arrow.prev{left:2px} .side-arrow.next{right:2px} .bottom{padding:7px 10px;gap:8px;flex-wrap:wrap;justify-content:center} .bottom-left{min-width:100px;flex:1} .seek{flex:2;min-width:140px;max-width:none} .page-state{font-size:12px} .page-detail{display:none} .jump{display:none} .help{display:none} .top-right .hide-small{display:none} .topbar{padding:8px 10px} .page-pip{right:10px;bottom:74px}}
 @media (prefers-reduced-motion:reduce){.sheet,.book-shell,.btn,.side-arrow{transition-duration:.01ms!important} .mobile-card.fwd,.mobile-card.back{animation-duration:.01ms!important}}
+
+/* Archive navigation: replaces the former decorative icon without adding toolbar width. */
+.archive-home{flex:0 0 40px;width:40px;height:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:white;text-decoration:none;line-height:1.05;font-weight:750}
+.archive-home>span:first-child{font-size:17px}
+.archive-home-word{font-size:8px;letter-spacing:.01em}
+.archive-home:hover{background:linear-gradient(135deg,#ff329d,#ff5ab4)}
+.archive-home:focus-visible{outline:2px solid #ff7fbc;outline-offset:3px}
 </style>
 </head>
 <body>
 <div class="app">
   <header class="topbar">
     <div class="brand">
-      <div class="logo">✺</div>
+      <a class="logo archive-home" href="archive/index.html" aria-label="Архив выпусков" title="Вернуться в архив"><span aria-hidden="true">⌂</span><span class="archive-home-word">Архив</span></a>
       <div>
         <div class="brand-title">ПУЛЬС <em>ЛЕОНИДЫ</em></div>
         <div class="brand-sub">№01 · Ноябрь 2026 · Журнал с чётким чтением и звуком</div>
